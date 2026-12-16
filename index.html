@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060a0b">
+  <meta name="description" content="Lothera Games’in 1–4 kişilik psikolojik korku oyunu Project Catatonia’yı keşfet. Oynanış ve oyun içi görüntüler.">
+  <title>Project Catatonia — Lothera Games</title>
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/game/silhouette.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="i-caret" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7.5-7.5L20 12l-7.5 7.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  </svg>
+  <a class="skip" href="#oyun" data-en="Skip to the game">Oyuna geç</a>
+  <header class="top" id="header">
+    <div class="wrap top-inner">
+      <a class="studio-logo" href="#ana-sayfa" aria-label="Lothera Games">
+        <img src="assets/brand/lothera.svg" width="37" height="38" alt="">
+        <span>LOTHERA<small>GAMES</small></span>
+      </a>
+      <nav class="nav" id="navigation" aria-label="Ana menü" data-label="Main menu">
+        <a href="#ana-sayfa" aria-current="location" data-en="Home" class="home">Ana Sayfa</a>
+        <a href="#oyun" data-en="Game">Oyun</a>
+        <a href="#galeri" data-en="Gallery">Galeri</a>
+        <a href="#studyo" data-en="Studio">Stüdyo</a>
+      </nav>
+      <div class="toolbar">
+        <div class="locales">
+          <button type="button" class="language" aria-expanded="false" aria-controls="languages" aria-label="Dil seçimi" data-label="Select language">
+            <svg class="icon"><use href="#i-globe"/></svg>
+            <span>TR</span>
+            <svg class="icon small"><use href="#i-caret"/></svg>
+          </button>
+          <div id="languages" hidden>
+            <button type="button" data-lang="tr" lang="tr" aria-pressed="true">Türkçe</button>
+            <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+          </div>
+        </div>
+        <button class="menu" aria-controls="navigation" aria-label="Menü" data-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="ana-sayfa" class="hero" aria-label="Project Catatonia">
+      <div class="scenes" aria-hidden="true">
+        <img class="scene shown" src="assets/game/silhouette.webp" fetchpriority="high" alt="">
+        <img class="scene" src="assets/game/ward.webp" alt="">
+        <img class="scene" src="assets/game/security.webp" alt="">
+      </div>
+      <div class="title-block">
+        <h1><span class="project">PROJECT</span>
+          <img src="assets/brand/catatonia.svg" alt="Catatonia" width="908" height="176">
+        </h1>
+      </div>
+      <div class="hero-bottom wrap">
+        <div class="game-facts">
+          <span class="system"><svg width="17" height="17" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zm9 0h8v8H9zM0 9h8v8H0zm9 0h8v8H9z"/></svg><span>Windows</span></span>
+          <span data-en="1–4 players">1–4 oyuncu</span>
+        </div>
+        <a class="scroll-cue" href="#oyun" aria-label="Oyunu keşfet" data-label="Explore the game">
+          <svg width="22" height="40" viewBox="0 0 22 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M11 1v36M3 29l8 8 8-8"/></svg>
+        </a>
+        <div class="carousel" role="group" aria-label="Sahneler" data-label="Scenes">
+          <button class="frame" aria-label="Kırmızı koridor" data-label="Red corridor" aria-pressed="true"><img src="assets/game/silhouette.webp" alt=""></button>
+          <button class="frame" aria-label="Koğuş koridoru" data-label="Ward corridor" aria-pressed="false"><img src="assets/game/ward.webp" alt=""></button>
+          <button class="frame" aria-label="Güvenlik odası" data-label="Security office" aria-pressed="false"><img src="assets/game/security.webp" alt=""></button>
+        </div>
+      </div>
+    </section>
+    <section id="oyun" class="details wrap">
+      <div class="game-top" data-reveal>
+        <div>
+          <p class="status" data-en="In development">Geliştirme aşamasında</p>
+          <h2 data-en="Gameplay">Oynanış</h2>
+        </div>
+        <p class="body-text" data-en="Project Catatonia is a first-person survival horror game for one to four players. Gather evidence, restore power and bring the servers online to unlock the exit.">Project Catatonia, birinci şahıs bakış açısıyla oynanan 1–4 kişilik bir korku ve hayatta kalma oyunu. Çıkışın kilidini açmak için kanıtları topla, elektriği geri getir ve sunucuları çalıştır.</p>
+      </div>
+      <div class="mechanics" data-reveal role="group" aria-label="Oynanış özellikleri" data-label="Gameplay features">
+        <button class="mechanic" type="button" aria-expanded="true" aria-controls="feature-0">
+          <img decoding="async" loading="lazy" src="assets/game/tablet.webp" alt="">
+          <span class="feature-name" data-en="Evidence">Kanıt toplama</span>
+          <span class="feature-copy" id="feature-0" aria-hidden="false" data-en="Photograph what you find. Your tablet keeps a record of the evidence and photos you collect.">Bulguları fotoğrafla. Çektiğin kareler ve topladığın kanıtlar tabletteki dosya arşivine kaydedilir.</span>
+          <span class="toggle-icon" aria-hidden="true"></span>
+        </button>
+        <button class="mechanic" type="button" aria-expanded="false" aria-controls="feature-1">
+          <img decoding="async" loading="lazy" src="assets/game/team.webp" alt="">
+          <span class="feature-name" data-en="Co-op">Takım oyunu</span>
+          <span class="feature-copy" id="feature-1" aria-hidden="true" data-en="One player can watch the security feeds while the others bring the servers back online.">Bir oyuncu güvenlik kameralarından koridorları izlerken diğerleri sunucuları devreye alabilir.</span>
+          <span class="toggle-icon" aria-hidden="true"></span>
+        </button>
+        <button class="mechanic" type="button" aria-expanded="false" aria-controls="feature-2">
+          <img decoding="async" loading="lazy" src="assets/game/alarm.webp" alt="">
+          <span class="feature-name" data-en="Pursuit">Takip</span>
+          <span class="feature-copy" id="feature-2" aria-hidden="true" data-en="The entity follows the sound of footsteps. Running drains stamina. You can hide in a locker to lose it.">Varlık, ayak seslerinin geldiği yere yönelir. Koştuğunda dayanıklılığın azalır. Bir dolaba saklanarak takibi atlatabilirsin.</span>
+          <span class="toggle-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+    <section id="galeri" class="gallery wrap">
+      <div class="gallery-top" data-reveal>
+        <h2 data-en="In-game stills">Oyun içinden</h2>
+        <div class="navigation"><button class="prev" aria-label="Önceki görüntü" data-label="Previous screenshot"><svg class="icon left"><use href="#i-arrow"/></svg></button>
+           <button class="next" aria-label="Sonraki görüntü" data-label="Next screenshot"><svg class="icon"><use href="#i-arrow"/></svg></button></div>
+      </div>
+      <div class="gallery-stage" data-reveal>
+        <button class="zoom" aria-haspopup="dialog" aria-label="Tam boy göster" data-label="View full size">
+          <img loading="lazy" src="assets/game/ward.webp" width="1920" height="1055" alt="">
+          <svg class="icon"><use href="#i-expand"/></svg>
+        </button>
+        <div class="thumbs">
+          <button class="shot" aria-pressed="true"><img loading="lazy" src="assets/game/ward.webp" width="1920" height="1055" alt=""><span class="sr" data-en="Ward corridor">Koğuş koridoru</span></button>
+          <button class="shot" aria-pressed="false"><img loading="lazy" src="assets/game/team.webp" width="1920" height="1055" alt=""><span class="sr" data-en="The team">Ekip</span></button>
+          <button class="shot" aria-pressed="false"><img loading="lazy" src="assets/game/security.webp" width="1920" height="1055" alt=""><span class="sr" data-en="Security office">Güvenlik odası</span></button>
+          <button class="shot" aria-pressed="false"><img loading="lazy" src="assets/game/corridor.webp" width="1920" height="1055" alt=""><span class="sr" data-en="Isolation wing">Tecrit katı</span></button>
+          <button class="shot" aria-pressed="false"><img loading="lazy" src="assets/game/cell.webp" width="1920" height="1055" alt=""><span class="sr" data-en="Cell 02">Hücre 02</span></button>
+          <button class="shot" aria-pressed="false"><img loading="lazy" src="assets/game/lab.webp" width="1920" height="1055" alt=""><span class="sr" data-en="Laboratory">Laboratuvar</span></button>
+          <button class="shot" aria-pressed="false"><img loading="lazy" src="assets/game/bunker.webp" width="1920" height="1055" alt=""><span class="sr" data-en="Northern Quarantine Bunker">Kuzey Karantina Sığınağı</span></button>
+          <button class="shot" aria-pressed="false"><img loading="lazy" src="assets/game/alarm.webp" width="1920" height="1055" alt=""><span class="sr" data-en="Alarm">Alarm</span></button>
+        </div>
+      </div>
+      <div class="shot-info" aria-live="polite"><b>01 / 08</b><span>Koğuş koridoru</span></div>
+    </section>
+    <section id="studyo" class="studio wrap" data-reveal>
+      <div class="studio-type"><img src="assets/brand/lothera.svg" alt="" width="87" height="90"><h2>Lothera Games</h2></div>
+      <div>
+        <p class="body-text" data-en="Lothera Games is the independent studio developing Project Catatonia for Windows.">Lothera Games, Project Catatonia’yı Windows için geliştiren bağımsız oyun stüdyosudur.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><small>© 2026 Lothera Games</small>
+    <a href="#ana-sayfa"><span data-en="Back to top">Başa dön</span><svg class="icon up"><use href="#i-arrow"/></svg></a>
+  </footer>
+  <dialog id="viewer" aria-labelledby="caption">
+    <div class="viewer-inner">
+      <div class="viewer-top">
+        <p id="caption" aria-live="polite"></p>
+        <button class="circle close" aria-label="Kapat" data-label="Close" autofocus><svg class="icon"><use href="#i-close"/></svg></button>
+      </div>
+      <img class="large" alt="">
+      <div class="viewer-controls">
+        <button class="circle prev" aria-label="Önceki görüntü" data-label="Previous screenshot"><svg class="icon left"><use href="#i-arrow"/></svg></button>
+        <span></span>
+        <button class="circle next" aria-label="Sonraki görüntü" data-label="Next screenshot"><svg class="icon"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
+

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 176" fill="#f3ecdc" fill-rule="evenodd">
+<title>Catatonia</title>
+<defs>
+  <path id="A" d="M1 169 27 8 64 7 89 169 61 169 57 136 31 136 26 169ZM34 114 54 114 44.5 32Z"/>
+  <path id="T" d="M0 8 78 7 78 31 53 31 53 169 26 169 25 31 0 31Z"/>
+  <filter id="wear" color-interpolation-filters="sRGB" x="-2%" y="-6%" width="104%" height="112%">
+    <feTurbulence type="fractalNoise" baseFrequency=".34 .24" numOctaves="4" seed="38" result="fine"/>
+    <feDisplacementMap in="SourceGraphic" in2="fine" scale="2.7" xChannelSelector="R" yChannelSelector="B" result="edge"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".65 .12" numOctaves="3" seed="9" result="fibres"/>
+    <feBlend in="fine" in2="fibres" mode="multiply"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4 1 0 0 -.74"/>
+    <feComposite operator="in" in="edge"/>
+  </filter>
+  <mask id="cuts">
+    <rect width="908" height="176" fill="white"/>
+    <path fill="black" d="M-4 56 124 52 83 54 104 55 67 56 33 55ZM11 132 56 130 2 135ZM127 107 295 105 206 108 181 107 151 109ZM296 31 494 29 418 31 405 30 326 33ZM350 152 518 149 469 152 401 152ZM488 87 799 79 737 82 748 83 669 84 635 86 579 86ZM629 13 655 81 631 24ZM705 134 872 133 793 135 772 134ZM845 48 912 45 859 49ZM543 3 549 54 546 43ZM180 171 175 107 177 152ZM96 88 171 86 111 89Z"/>
+  </mask>
+</defs>
+<g filter="url(#wear)" mask="url(#cuts)">
+  <path d="M84 67 57 67V45Q57 29 44 29Q31 29 31 45L31 131Q31 147 44 147Q57 147 57 131V105L84 105V130Q84 171 43 171Q4 171 4 131V45Q4 5 44 5Q84 5 84 45Z"/>
+  <use href="#A" x="108"/>
+  <use href="#T" x="207"/>
+  <use href="#A" x="295"/>
+  <use href="#T" x="394"/>
+  <path d="M536 5Q577 5 577 45V130Q577 171 536 171Q495 171 495 130V45Q495 5 536 5ZM536 29Q522 29 522 45V131Q522 147 536 147Q550 147 550 131V45Q550 29 536 29Z"/>
+  <path d="M609 169V7L640 7 674 110 671 7H696V169H668L631 58 634 169Z"/>
+  <path d="M741 8 769 7 768 169 741 169Z"/>
+  <use href="#A" x="816"/>
+</g></svg>

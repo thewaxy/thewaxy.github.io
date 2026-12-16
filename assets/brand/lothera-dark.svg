@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="480" viewBox="0 0 232 240" role="img" aria-labelledby="title">
+  <title id="title">Lothera Games</title>
+  <g class="upper" fill="#242424">
+    <path d="M54 0H179L0 185V145Q0 126 13 112L87 35Z"/>
+    <path d="M0 207 200 0H232V33L32 240H0Z"/>
+    <path d="M53 240 232 55V189L197 153L124 229Q113 240 96 240Z"/>
+  </g>
+  <g class="lower" fill="#060606">
+    <path d="M0 158 153 0H179L0 185Z"/>
+    <path d="M0 240 232 0V33L32 240Z"/>
+    <path d="M79 240 232 82V189L197 153L124 229Q113 240 96 240Z"/>
+  </g>
+</svg>
